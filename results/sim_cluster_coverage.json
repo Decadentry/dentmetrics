@@ -1,0 +1,152 @@
+{
+  "seed": 20261210,
+  "nominal": 0.95,
+  "n_boot": 1000,
+  "design": "each tooth positive w.p. 0.3; detection logit = logit(0.8) + u_patient, u ~ N(0, sigma^2); the patient-level percentile bootstrap is vectorised here (same algorithm as dentmetrics.intervals.cluster_bootstrap_ci, checked in tests/test_intervals.py)",
+  "rows": [
+    {
+      "sigma_patient_logit": 0.0,
+      "true_sensitivity": 0.8000000000000003,
+      "patients": 30,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.962,
+      "coverage_cluster_bootstrap": 0.927,
+      "mean_width_wilson": 0.2511248706869418,
+      "mean_width_cluster_bootstrap": 0.2528226229703447,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 0.0,
+      "true_sensitivity": 0.8000000000000003,
+      "patients": 30,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.957,
+      "coverage_cluster_bootstrap": 0.937,
+      "mean_width_wilson": 0.14927977923346772,
+      "mean_width_cluster_bootstrap": 0.1467923482332559,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 0.0,
+      "true_sensitivity": 0.8000000000000003,
+      "patients": 100,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.947,
+      "coverage_cluster_bootstrap": 0.938,
+      "mean_width_wilson": 0.14213195321840233,
+      "mean_width_cluster_bootstrap": 0.14184970551821663,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 0.0,
+      "true_sensitivity": 0.8000000000000003,
+      "patients": 100,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.951,
+      "coverage_cluster_bootstrap": 0.946,
+      "mean_width_wilson": 0.08252890946841056,
+      "mean_width_cluster_bootstrap": 0.08169356009891657,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 1.0,
+      "true_sensitivity": 0.7611405894951447,
+      "patients": 30,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.933,
+      "coverage_cluster_bootstrap": 0.916,
+      "mean_width_wilson": 0.26650629389634994,
+      "mean_width_cluster_bootstrap": 0.28678688538363317,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 1.0,
+      "true_sensitivity": 0.7611405894951447,
+      "patients": 30,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.892,
+      "coverage_cluster_bootstrap": 0.921,
+      "mean_width_wilson": 0.1577291812860844,
+      "mean_width_cluster_bootstrap": 0.18746347520454473,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 1.0,
+      "true_sensitivity": 0.7611405894951447,
+      "patients": 100,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.93,
+      "coverage_cluster_bootstrap": 0.934,
+      "mean_width_wilson": 0.15036378424360383,
+      "mean_width_cluster_bootstrap": 0.15960898466315457,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 1.0,
+      "true_sensitivity": 0.7611405894951447,
+      "patients": 100,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.899,
+      "coverage_cluster_bootstrap": 0.945,
+      "mean_width_wilson": 0.08762163307092645,
+      "mean_width_cluster_bootstrap": 0.10555798972280098,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 2.0,
+      "true_sensitivity": 0.7002795711101576,
+      "patients": 30,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.911,
+      "coverage_cluster_bootstrap": 0.927,
+      "mean_width_wilson": 0.28281946098929417,
+      "mean_width_cluster_bootstrap": 0.332594914269475,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 2.0,
+      "true_sensitivity": 0.7002795711101576,
+      "patients": 30,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.811,
+      "coverage_cluster_bootstrap": 0.934,
+      "mean_width_wilson": 0.16935202347815323,
+      "mean_width_cluster_bootstrap": 0.25025592686691317,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 2.0,
+      "true_sensitivity": 0.7002795711101576,
+      "patients": 100,
+      "teeth_per_patient": 4,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.918,
+      "coverage_cluster_bootstrap": 0.95,
+      "mean_width_wilson": 0.16176166980875722,
+      "mean_width_cluster_bootstrap": 0.18716400962942398,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    },
+    {
+      "sigma_patient_logit": 2.0,
+      "true_sensitivity": 0.7002795711101576,
+      "patients": 100,
+      "teeth_per_patient": 12,
+      "reps": 1000,
+      "coverage_wilson_tooth_level": 0.791,
+      "coverage_cluster_bootstrap": 0.937,
+      "mean_width_wilson": 0.09385977864017306,
+      "mean_width_cluster_bootstrap": 0.13983015672346186,
+      "monte_carlo_se_at_0.95": 0.006892024376045111
+    }
+  ]
+}

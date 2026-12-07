@@ -1,0 +1,12 @@
+{
+  "n_images": 200,
+  "n_reference_boxes": 378,
+  "n_predicted_boxes": 421,
+  "seed": 20261212,
+  "mAP@0.50 (all-point)": 0.7057942205906745,
+  "mAP@0.75 (all-point)": 0.39907248789827526,
+  "mAP@0.50:0.95 (all-point)": 0.3989166081880512,
+  "mAP@0.50 (coco-point)": 0.704846656853977,
+  "mAP@0.75 (coco-point)": 0.3986122888599662,
+  "mAP@0.50:0.95 (coco-point)": 0.3985598300043387
+}

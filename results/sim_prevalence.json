@@ -1,0 +1,144 @@
+{
+  "seed": 20261206,
+  "target_sensitivity_specificity": 0.9,
+  "binormal_d_prime": 2.5631031310892007,
+  "threshold": 1.2815515655446004,
+  "theoretical_auroc": 0.9650368366397468,
+  "n_per_prevalence": 200000,
+  "design": "same simulated scores give the threshold metrics (score >= d'/2) and the threshold-free metrics",
+  "rows": [
+    {
+      "prevalence": 0.5,
+      "fixed_threshold_model": {
+        "sensitivity": 0.8998,
+        "specificity": 0.89905,
+        "accuracy": 0.899425,
+        "balanced_accuracy": 0.899425,
+        "ppv": 0.8991256557581814,
+        "npv": 0.8997247935951964,
+        "f1": 0.8994627014869424,
+        "mcc": 0.7988502246766572
+      },
+      "all_negative_accuracy": 0.5,
+      "score_model": {
+        "auroc": 0.9646427045,
+        "auprc": 0.9654251420972293,
+        "auprc_random_baseline": 0.5
+      }
+    },
+    {
+      "prevalence": 0.3,
+      "fixed_threshold_model": {
+        "sensitivity": 0.8983,
+        "specificity": 0.9003142857142857,
+        "accuracy": 0.89971,
+        "balanced_accuracy": 0.8993071428571429,
+        "ppv": 0.7943231054912017,
+        "npv": 0.9538238009474369,
+        "f1": 0.8431179313904923,
+        "mcc": 0.7729688268583966
+      },
+      "all_negative_accuracy": 0.7,
+      "score_model": {
+        "auroc": 0.9649082766666667,
+        "auprc": 0.9311963726079383,
+        "auprc_random_baseline": 0.3
+      }
+    },
+    {
+      "prevalence": 0.2,
+      "fixed_threshold_model": {
+        "sensitivity": 0.901725,
+        "specificity": 0.9001375,
+        "accuracy": 0.900455,
+        "balanced_accuracy": 0.90093125,
+        "ppv": 0.6930082425500029,
+        "npv": 0.973430751657621,
+        "f1": 0.7837083229219856,
+        "mcc": 0.7310215030987877
+      },
+      "all_negative_accuracy": 0.8,
+      "score_model": {
+        "auroc": 0.9656863078125,
+        "auprc": 0.8993944910070446,
+        "auprc_random_baseline": 0.2
+      }
+    },
+    {
+      "prevalence": 0.1,
+      "fixed_threshold_model": {
+        "sensitivity": 0.8996,
+        "specificity": 0.9002666666666667,
+        "accuracy": 0.9002,
+        "balanced_accuracy": 0.8999333333333333,
+        "ppv": 0.5005564210994881,
+        "npv": 0.9877602769785927,
+        "f1": 0.6432146432146432,
+        "mcc": 0.6249705989639732
+      },
+      "all_negative_accuracy": 0.9,
+      "score_model": {
+        "auroc": 0.9649667716666667,
+        "auprc": 0.8276928063196904,
+        "auprc_random_baseline": 0.1
+      }
+    },
+    {
+      "prevalence": 0.05,
+      "fixed_threshold_model": {
+        "sensitivity": 0.8989,
+        "specificity": 0.899621052631579,
+        "accuracy": 0.899585,
+        "balanced_accuracy": 0.8992605263157896,
+        "ppv": 0.32033783542995614,
+        "npv": 0.9941200076771413,
+        "f1": 0.47234702188592,
+        "mcc": 0.5010999978907756
+      },
+      "all_negative_accuracy": 0.95,
+      "score_model": {
+        "auroc": 0.9648779984210526,
+        "auprc": 0.7388983006658547,
+        "auprc_random_baseline": 0.05
+      }
+    },
+    {
+      "prevalence": 0.02,
+      "fixed_threshold_model": {
+        "sensitivity": 0.89625,
+        "specificity": 0.9013877551020408,
+        "accuracy": 0.901285,
+        "balanced_accuracy": 0.8988188775510204,
+        "ppv": 0.15646139745995724,
+        "npv": 0.9976565191120749,
+        "f1": 0.26641400066882176,
+        "mcc": 0.35061413119770185
+      },
+      "all_negative_accuracy": 0.98,
+      "score_model": {
+        "auroc": 0.9643557410714285,
+        "auprc": 0.6063338983807582,
+        "auprc_random_baseline": 0.02
+      }
+    },
+    {
+      "prevalence": 0.01,
+      "fixed_threshold_model": {
+        "sensitivity": 0.905,
+        "specificity": 0.8988232323232324,
+        "accuracy": 0.898885,
+        "balanced_accuracy": 0.9019116161616162,
+        "ppv": 0.08286407544751179,
+        "npv": 0.9989335249246452,
+        "f1": 0.151826531896154,
+        "mcc": 0.2564192105272754
+      },
+      "all_negative_accuracy": 0.99,
+      "score_model": {
+        "auroc": 0.9655680075757576,
+        "auprc": 0.4722980148116819,
+        "auprc_random_baseline": 0.01
+      }
+    }
+  ]
+}

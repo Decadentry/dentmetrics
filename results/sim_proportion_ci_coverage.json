@@ -1,0 +1,224 @@
+{
+  "nominal": 0.95,
+  "rows": [
+    {
+      "n_positive": 10,
+      "true_sensitivity": 0.5,
+      "wald": 0.8906249999999998,
+      "wilson": 0.9785156249999999,
+      "clopper-pearson": 0.9785156249999999,
+      "jeffreys": 0.9785156249999999
+    },
+    {
+      "n_positive": 10,
+      "true_sensitivity": 0.8,
+      "wald": 0.8862564351999995,
+      "wilson": 0.9672065023999996,
+      "clopper-pearson": 0.9936306175999996,
+      "jeffreys": 0.9672065023999996
+    },
+    {
+      "n_positive": 10,
+      "true_sensitivity": 0.9,
+      "wald": 0.6496866224999995,
+      "wilson": 0.9298091735999996,
+      "clopper-pearson": 0.9872048015999997,
+      "jeffreys": 0.9872048015999997
+    },
+    {
+      "n_positive": 10,
+      "true_sensitivity": 0.95,
+      "wald": 0.4002345628237306,
+      "wilson": 0.9138616441006834,
+      "clopper-pearson": 0.988496442620703,
+      "jeffreys": 0.988496442620703
+    },
+    {
+      "n_positive": 10,
+      "true_sensitivity": 0.99,
+      "wald": 0.09550407587328977,
+      "wilson": 0.9043820750088044,
+      "clopper-pearson": 0.9957337997571685,
+      "jeffreys": 0.9043820750088044
+    },
+    {
+      "n_positive": 20,
+      "true_sensitivity": 0.5,
+      "wald": 0.9586105346679689,
+      "wilson": 0.9586105346679689,
+      "clopper-pearson": 0.9586105346679689,
+      "jeffreys": 0.9586105346679689
+    },
+    {
+      "n_positive": 20,
+      "true_sensitivity": 0.8,
+      "wald": 0.9208429234028648,
+      "wilson": 0.9563281218730563,
+      "clopper-pearson": 0.9784889986332072,
+      "jeffreys": 0.9563281218730563
+    },
+    {
+      "n_positive": 20,
+      "true_sensitivity": 0.9,
+      "wald": 0.8760372560004642,
+      "wilson": 0.9568255047155363,
+      "clopper-pearson": 0.9887468658354907,
+      "jeffreys": 0.9568255047155363
+    },
+    {
+      "n_positive": 20,
+      "true_sensitivity": 0.95,
+      "wald": 0.6389401372568058,
+      "wilson": 0.9245163262115035,
+      "clopper-pearson": 0.9840984739802363,
+      "jeffreys": 0.9840984739802363
+    },
+    {
+      "n_positive": 20,
+      "true_sensitivity": 0.99,
+      "wald": 0.18205044147512683,
+      "wilson": 0.9831406623643483,
+      "clopper-pearson": 0.9831406623643483,
+      "jeffreys": 0.9831406623643483
+    },
+    {
+      "n_positive": 50,
+      "true_sensitivity": 0.5,
+      "wald": 0.9350913529277275,
+      "wilson": 0.9350913529277275,
+      "clopper-pearson": 0.9671608624357312,
+      "jeffreys": 0.9350913529277275
+    },
+    {
+      "n_positive": 50,
+      "true_sensitivity": 0.8,
+      "wald": 0.937531123312009,
+      "wilson": 0.9507005621577435,
+      "clopper-pearson": 0.9670623276225334,
+      "jeffreys": 0.9507005621577435
+    },
+    {
+      "n_positive": 50,
+      "true_sensitivity": 0.9,
+      "wald": 0.8789166420663238,
+      "wilson": 0.9703082890880886,
+      "clopper-pearson": 0.9703082890880886,
+      "jeffreys": 0.9416762046029769
+    },
+    {
+      "n_positive": 50,
+      "true_sensitivity": 0.95,
+      "wald": 0.9198666815009893,
+      "wilson": 0.9622238270102225,
+      "clopper-pearson": 0.9882135522027357,
+      "jeffreys": 0.8852788517335093
+    },
+    {
+      "n_positive": 50,
+      "true_sensitivity": 0.99,
+      "wald": 0.3948482435943917,
+      "wilson": 0.9105646869039692,
+      "clopper-pearson": 0.9861827291693994,
+      "jeffreys": 0.9861827291693994
+    },
+    {
+      "n_positive": 100,
+      "true_sensitivity": 0.5,
+      "wald": 0.9431120663590191,
+      "wilson": 0.9431120663590191,
+      "clopper-pearson": 0.964799799782295,
+      "jeffreys": 0.9431120663590191
+    },
+    {
+      "n_positive": 100,
+      "true_sensitivity": 0.8,
+      "wald": 0.9330675561070422,
+      "wilson": 0.9405196171395286,
+      "clopper-pearson": 0.9674049169197063,
+      "jeffreys": 0.9546510400464311
+    },
+    {
+      "n_positive": 100,
+      "true_sensitivity": 0.9,
+      "wald": 0.9324158342508408,
+      "wilson": 0.9363983902254397,
+      "clopper-pearson": 0.9556901071912228,
+      "jeffreys": 0.9556901071912228
+    },
+    {
+      "n_positive": 100,
+      "true_sensitivity": 0.95,
+      "wald": 0.8774628363485133,
+      "wilson": 0.9658911766162495,
+      "clopper-pearson": 0.9826070607121808,
+      "jeffreys": 0.9347304965092285
+    },
+    {
+      "n_positive": 100,
+      "true_sensitivity": 0.99,
+      "wald": 0.6334331242627773,
+      "wilson": 0.9206267977478191,
+      "clopper-pearson": 0.9816259635553499,
+      "jeffreys": 0.9816259635553499
+    },
+    {
+      "n_positive": 200,
+      "true_sensitivity": 0.5,
+      "wald": 0.9440342595057348,
+      "wilson": 0.9440342595057348,
+      "clopper-pearson": 0.9599628083865999,
+      "jeffreys": 0.9440342595057348
+    },
+    {
+      "n_positive": 200,
+      "true_sensitivity": 0.8,
+      "wald": 0.9412309300469447,
+      "wilson": 0.958497944864791,
+      "clopper-pearson": 0.958497944864791,
+      "jeffreys": 0.9481505895014448
+    },
+    {
+      "n_positive": 200,
+      "true_sensitivity": 0.9,
+      "wald": 0.9271113909311455,
+      "wilson": 0.956118236711414,
+      "clopper-pearson": 0.9668839008979295,
+      "jeffreys": 0.9408612410848116
+    },
+    {
+      "n_positive": 200,
+      "true_sensitivity": 0.95,
+      "wald": 0.9255680612268149,
+      "wilson": 0.967152163856725,
+      "clopper-pearson": 0.967152163856725,
+      "jeffreys": 0.9497537402437065
+    },
+    {
+      "n_positive": 200,
+      "true_sensitivity": 0.99,
+      "wald": 0.8650077679915176,
+      "wilson": 0.948253736369214,
+      "clopper-pearson": 0.9839770930908224,
+      "jeffreys": 0.9839770930908224
+    }
+  ],
+  "summary": {
+    "wald": {
+      "mean": 0.7794994343852817,
+      "min": 0.09550407587328977
+    },
+    "wilson": {
+      "mean": 0.9473075710970233,
+      "min": 0.9043820750088044
+    },
+    "clopper-pearson": {
+      "mean": 0.9761678536734094,
+      "min": 0.9556901071912228
+    },
+    "jeffreys": {
+      "mean": 0.9560130016763912,
+      "min": 0.8852788517335093
+    }
+  },
+  "method": "exact binomial enumeration"
+}

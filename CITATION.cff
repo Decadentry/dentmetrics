@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it, the original article and the survey dataset below."
+title: "dentmetrics: task-aware performance metrics for dental AI and an open re-analysis of a metrics-knowledge survey"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/Decadentry/dentmetrics"
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+keywords:
+  - dental AI
+  - performance metrics
+  - confidence intervals
+  - reporting
+  - reproducibility
+references:
+  - type: article
+    title: "Knowledge and Awareness of Performance Metrics in Dental Image Analysis With Artificial Intelligence: A Cross-Sectional Survey of Researchers and Clinicians"
+    authors:
+      - family-names: "Ramani"
+        given-names: "Rishi"
+      - family-names: "Jones"
+        given-names: "Bree"
+      - family-names: "Chaurasia"
+        given-names: "Akhilanand"
+      - family-names: "Khazaei"
+        given-names: "Yeganeh"
+      - family-names: "Schwärzler"
+        given-names: "Julia"
+      - family-names: "Uribe"
+        given-names: "Sergio E"
+      - family-names: "Schwendicke"
+        given-names: "Falk"
+      - family-names: "Tichy"
+        given-names: "Antonin"
+    journal: "International Dental Journal"
+    volume: 76
+    issue: 4
+    start: 109566
+    year: 2026
+    doi: "10.1016/j.identj.2026.109566"
+  - type: dataset
+    title: "Knowledge and awareness of Performance Metrics in Dental Image Analysis: A Cross-Sectional Survey of Researchers and Clinicians (survey data)"
+    authors:
+      - family-names: "Ramani"
+        given-names: "Rishi"
+    publisher:
+      name: "Zenodo"
+    year: 2025
+    doi: "10.5281/zenodo.18111904"
+    license: CC-BY-4.0

@@ -1,0 +1,147 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,hyperref,xcolor}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal}
+\setlength{\parskip}{3pt}
+\title{\textbf{dentmetrics}: task-aware performance metrics for dental AI\\and an open reproduction of a survey on metric knowledge\\[4pt]\large Technical note, version 1.0.0}
+\author{Hossein Boustani Hezarani\\\small Decadentry \quad ORCID \href{https://orcid.org/0009-0007-8481-0498}{0009-0007-8481-0498}}
+\date{7 December 2026}
+\begin{document}\sloppy
+\maketitle
+\begin{abstract}
+\noindent Ramani et al.\ surveyed 100 oral-health researchers and clinicians and found that fully correct
+answers to questions on AI performance metrics were rare (mean 17.1\%) and released their data
+openly~\cite{ramani2026,ramani2025data}. We release \texttt{dentmetrics}, a tested Python library and
+command-line tool that computes the metrics these questions concern (confusion-matrix metrics with
+confidence intervals, AUROC with DeLong intervals, average precision, calibration, Dice, IoU, HD95 and
+detection mAP), checks whether reported rounded metrics fit any integer confusion matrix, and explains each
+metric in plain language. From the open data it reproduces all published summary scores and the
+percentage fully correct for 11 of 12 items directly and for the twelfth with an inferred answer key; two
+item-level table discrepancies are documented. Simulations illustrate metric behaviour behind the
+misconceptions the survey reports: at a fixed threshold with sensitivity and specificity 0.90,
+precision falls from 0.90 to 0.08 between 50\% and 1\% prevalence while accuracy stays 0.90; tooth-level
+intervals that ignore patient clustering covered 79\% instead of 95\% in a strongly clustered scenario.
+Research and education use only.
+\end{abstract}
+
+\section{Background}
+Metric choice shapes how dental AI is judged. Reporting guidance for dental AI and for prediction models
+asks for task-appropriate metrics with uncertainty~\cite{schwendicke2021,tripodai}, and Metrics Reloaded
+maps image-analysis tasks to metrics and their pitfalls~\cite{metricsreloaded}. Ramani et al.\ showed that
+knowledge of these metrics among oral-health researchers and clinicians is limited: theory questions were
+rarely fully correct (1--15\%) and applied scenarios 17--37\%, with synonym confusion (sensitivity and
+recall), familiarity bias towards accuracy and task--metric misalignment~\cite{ramani2026}. Their open data
+make the analysis reproducible. This note describes a tool that reproduces it and offers the metrics,
+intervals and explanations the survey asks about.
+
+\section{Methods}
+\textbf{Library.} Confusion-matrix metrics (sensitivity/recall, specificity, PPV/precision, NPV, accuracy,
+balanced accuracy, F1, MCC, likelihood ratios) with Wilson, Clopper--Pearson, Jeffreys or Wald intervals
+for proportions~\cite{brown2001} and percentile bootstrap intervals for derived metrics, including a
+patient-level cluster bootstrap for several teeth per patient; PPV and NPV at a target prevalence; AUROC
+(Mann--Whitney) with DeLong variance and a logit-scale interval~\cite{delong1988}; average precision; Brier
+score and expected calibration error; Dice, IoU and HD95 (larger of the two directed 95th-percentile boundary distances, in pixels or physical units); box IoU in 2D
+and 3D and AP/mAP with all-point or 101-point interpolation. A consistency checker, in the spirit of the
+GRIM test~\cite{grim}, enumerates every integer confusion matrix with the stated $n$ whose metrics round
+to the reported values, and, when none exists, which metric is incompatible with the others. A guide
+module gives formulas, plain-language meanings, uses and pitfalls, and a metric set per task. In 69 tests, AUROC, average
+precision, ROC/PR curves and the confusion-matrix metrics are cross-checked against scikit-learn; DeLong
+standard errors, Dice/IoU, HD95, box IoU, AP/mAP and the checker are tested on hand-computed cases; the
+cluster bootstrap is tested against an independent vectorised implementation. GitHub Actions runs the tests
+on Python 3.10--3.12. Unlike general toolkits (scikit-learn, MONAI, pycocotools), the library combines these
+metrics with intervals, the checker and dental task guidance in one small package; the task sets follow
+Metrics Reloaded and the dental AI checklist~\cite{metricsreloaded,schwendicke2021}.
+
+\textbf{Survey reproduction.} Data: Zenodo record 18111904 (CC BY 4.0), downloaded by script and not
+redistributed. Scoring follows the article: a multiple-answer theory item is fully correct when exactly the
+keyed options are chosen and partial when a non-empty subset of the key and no wrong option is chosen
+(credit = share of the key); applied items have one answer. Keys follow the article's tables. The key for
+the balanced-accuracy item (T6) is inferred: the article names two ideas (mean of sensitivity and
+specificity; adjusts for class imbalance); the two-option keys give 0\% fully correct, and only the
+three-option key that adds the option that accuracy is sensitive to class imbalance reproduces the
+published 6\%, so this match holds by construction. Extensions (exploratory): percentile bootstrap intervals of mean scores; KR-20
+reliability of the 12 strict item scores; Spearman correlation (bootstrap CI) of mean self-rated
+confidence with score; and overall partial-credit score by AI experience (``none = only the
+no-experience option ticked), with a bootstrap CI for the difference.
+
+\textbf{Simulations} (fixed seeds, about one minute on a laptop CPU): (i) one binormal score model
+($d'=2\Phi^{-1}(0.9)$, threshold $d'/2$) at prevalences 0.5--0.01, $n=200{,}000$ each; (ii) exact binomial
+coverage of 95\% intervals for sensitivity with 10, 20, 50, 100 or 200 positives and true sensitivity 0.5,
+0.8, 0.9, 0.95 or 0.99; (iii) clustered teeth: 30 or 100
+patients, 4 or 12 teeth each, tooth positive with probability 0.3, detection logit $=\mathrm{logit}(0.8)+u$,
+$u\sim N(0,\sigma^2)$, $\sigma\in\{0,1,2\}$, 1{,}000 repetitions; the target is the marginal tooth-level
+sensitivity, and the cluster bootstrap resamples patients (1{,}000 resamples); (iv) mean Dice vs mean IoU rankings in
+20{,}000 simulated two-method comparisons (40 images per method, per-image Dice from Beta distributions
+with mean 0.6--0.95 plus up to 20\% failures); (v) the checker on 1{,}000 random confusion matrices ($n$ 50--1{,}000, prevalence 0.05--0.6, sensitivity
+and specificity 0.5--0.99), and on 500 of them with accuracy shifted by 0.2--5 points; (vi) mAP of
+one simulated set of 3D lesion detections at several IoU thresholds.
+
+\section{Results}
+\textbf{Survey.} From the open data ($n=100$) the tool reproduces the published fully correct score (mean
+17.1\%, SD 15.2\%), theory score 1.41 of 6, applied score 1.7 of 6 and overall score 3.11 of 12 (25.9\%),
+and the published \% fully correct for all 12 items (Table~\ref{tab:survey}). Ten of 12 items also match the
+partial/incorrect split. For the F1 item the data give 58\% partial and 40\% incorrect where the table
+shows 54\% and 44\%; the data values are consistent with the article's own theory mean. The published row
+for T6 sums to 101\%; the data give 6/61/33. Extensions: fully correct 17.1\% (95\% CI 14.1--20.2\%);
+KR-20 0.60; confidence vs score $\rho=0.33$ (0.13--0.51); respondents with some AI experience scored 29.5\%
+vs 20.5\% (difference 9.0 points, 3.9--14.0; 60 vs 40 people by our definition, 41 without experience in
+the article).
+
+\begin{table}[h]\centering\small
+\caption{Percentage fully correct per item: published and reproduced from the open data ($n=100$).}\label{tab:survey}
+\begin{tabular}{lcccccccccccc}\toprule
+ & T1 & T2 & T3 & T4 & T5 & T6 & A1 & A2 & A3 & A4 & A5 & A6\\\midrule
+Published & 6 & 5 & 15 & 2 & 1 & 6 & 36 & 32 & 37 & 22 & 26 & 17\\
+Reproduced & 6 & 5 & 15 & 2 & 1 & 6 & 36 & 32 & 37 & 22 & 26 & 17\\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Simulations.} (i) With sensitivity and specificity 0.90 at every prevalence, accuracy stayed 0.90
+and AUROC 0.965, while PPV fell from 0.90 to 0.08, F1 from 0.90 to 0.15, MCC from 0.80 to 0.26 and
+AUPRC from 0.97 to 0.47 between 50\% and 1\% prevalence (Figure~\ref{fig:prev}). (ii) Mean (minimum)
+coverage: Wald 0.78 (0.10), Wilson 0.947 (0.904), Jeffreys 0.956 (0.885), Clopper--Pearson 0.976 (0.956).
+(iii) With $\sigma=2$, 100 patients and 12 teeth, tooth-level Wilson intervals covered 0.79 and the
+cluster bootstrap 0.94; with 30 patients the cluster bootstrap covered 0.92--0.94 (Monte Carlo SE 0.007),
+and with $\sigma=0$ the Wilson interval was closer to nominal. (iv) Mean Dice and mean IoU disagreed on the
+better method in 4.6\% of comparisons and in 32\% of those with mean Dice differences below 0.02. (v) With
+sensitivity, specificity and accuracy reported to one decimal in percent, 72\% of matrices were uniquely
+recovered (95\% when PPV was added), and a 0.5-point change in accuracy was detected in all 500 tested
+cases (0.2 points: 99.4\%; $n\le1{,}000$ only). (vi) mAP was 0.71 at IoU 0.50, 0.40 at IoU 0.75 and 0.40 averaged over IoU 0.50:0.95; the interpolation rule changed mAP
+by less than 0.001.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.62\linewidth]{../figures/prevalence.png}
+\caption{One binormal score model and threshold (sensitivity = specificity = 0.90) applied at prevalences from 50\% to 1\% (simulation, 200{,}000 cases each).}\label{fig:prev}
+\end{figure}
+
+\section{Discussion and limitations}
+The reproduction confirms the article's results from its open data: 11 of 12 items directly, one through
+an inferred key, with two small table discrepancies. The library and simulations are teaching and checking aids; they illustrate
+why precision-type metrics need the prevalence~\cite{saito2015}, why clustered data need cluster-aware intervals, why the
+IoU threshold must be reported in detection, and why mean Dice and mean IoU can rank methods differently.
+Limitations: the survey sample is self-selected and the extensions are exploratory; simulation results
+depend on the chosen scenarios; the checker assumes a single $2\times2$ table, so averages over folds,
+classes or readers can appear inconsistent for legitimate reasons; the cluster bootstrap under-covers with
+few patients. The tool has not been evaluated as an educational intervention.
+
+\section*{Availability}
+Code (MIT), results and figures: \url{https://github.com/Decadentry/dentmetrics}; archived on Zenodo
+(DOI given in the repository). Survey data are downloaded by script under CC BY 4.0. Not a medical device;
+research and education use only. The original authors were not involved and do not endorse this work.
+\textbf{Funding:} none. \textbf{Competing interests:} none. \textbf{Ethics:} secondary analysis of a
+public, anonymised dataset released under CC BY 4.0; no new data were collected.
+
+\begin{thebibliography}{10}\small
+\bibitem{ramani2026} Ramani R, Jones B, Chaurasia A, Khazaei Y, Schw\"arzler J, Uribe SE, Schwendicke F, Tichy A. Knowledge and awareness of performance metrics in dental image analysis with artificial intelligence: a cross-sectional survey of researchers and clinicians. \emph{Int Dent J}. 2026;76(4):109566. doi:\href{https://doi.org/10.1016/j.identj.2026.109566}{10.1016/j.identj.2026.109566}
+\bibitem{ramani2025data} Ramani R, Jones B, Chaurasia A, Khazaei Y, Schw\"arzler J, Uribe SE, Schwendicke F, Tichy A. Knowledge and awareness of performance metrics in dental image analysis: a cross-sectional survey of researchers and clinicians [dataset]. Zenodo; 2025. doi:\href{https://doi.org/10.5281/zenodo.18111904}{10.5281/zenodo.18111904}
+\bibitem{schwendicke2021} Schwendicke F, Singh T, Lee JH, et al. Artificial intelligence in dental research: checklist for authors, reviewers, readers. \emph{J Dent}. 2021;107:103610. doi:\href{https://doi.org/10.1016/j.jdent.2021.103610}{10.1016/j.jdent.2021.103610}
+\bibitem{tripodai} Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. \emph{BMJ}. 2024;385:e078378. doi:\href{https://doi.org/10.1136/bmj-2023-078378}{10.1136/bmj-2023-078378}
+\bibitem{metricsreloaded} Maier-Hein L, Reinke A, Godau P, et al. Metrics reloaded: recommendations for image analysis validation. \emph{Nat Methods}. 2024;21(2):195--212. doi:\href{https://doi.org/10.1038/s41592-023-02151-z}{10.1038/s41592-023-02151-z}
+\bibitem{brown2001} Brown LD, Cai TT, DasGupta A. Interval estimation for a binomial proportion. \emph{Stat Sci}. 2001;16(2):101--133. doi:\href{https://doi.org/10.1214/ss/1009213286}{10.1214/ss/1009213286}
+\bibitem{delong1988} DeLong ER, DeLong DM, Clarke-Pearson DL. Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach. \emph{Biometrics}. 1988;44(3):837--845. doi:\href{https://doi.org/10.2307/2531595}{10.2307/2531595}
+\bibitem{grim} Brown NJL, Heathers JAJ. The GRIM test: a simple technique detects numerous anomalies in the reporting of results in psychology. \emph{Soc Psychol Personal Sci}. 2017;8(4):363--369. doi:\href{https://doi.org/10.1177/1948550616673876}{10.1177/1948550616673876}
+\bibitem{saito2015} Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. \emph{PLoS One}. 2015;10(3):e0118432. doi:\href{https://doi.org/10.1371/journal.pone.0118432}{10.1371/journal.pone.0118432}
+\end{thebibliography}
+\end{document}

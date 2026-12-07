@@ -1,0 +1,14 @@
+{
+  "title": "dentmetrics: task-aware performance metrics for dental AI and an open re-analysis of a metrics-knowledge survey",
+  "description": "Tested Python library and CLI for performance metrics in dental AI (confusion-matrix metrics with confidence intervals, DeLong AUROC, AUPRC, calibration, Dice/IoU/HD95, detection mAP), a consistency checker for reported rounded metrics, plain-language metric explanations, and an open reproduction of the survey by Ramani et al. (Int Dent J 2026) from its public data, with simulations of metric behaviour. Research and education use only; not a medical device.",
+  "upload_type": "software",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "keywords": ["dental AI", "performance metrics", "confidence intervals", "Dice", "mAP", "reporting", "reproducibility", "survey re-analysis"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1016/j.identj.2026.109566", "relation": "references", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.5281/zenodo.18111904", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "dataset"}
+  ]
+}

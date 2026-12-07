@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dentmetrics"
+version = "1.0.0"
+description = "Task-aware performance metrics for dental AI (classification, detection, segmentation, calibration) with confidence intervals, a consistency checker for reported metrics, and an open re-analysis of the Ramani et al. metrics-knowledge survey"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Hossein Boustani Hezarani"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9", "pandas>=1.5"]
+keywords = ["dental AI", "performance metrics", "evaluation", "confidence intervals", "Dice", "mAP", "reporting"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+survey = ["openpyxl>=3.0"]
+dev = ["pytest>=7", "ruff>=0.4", "scikit-learn>=1.2", "openpyxl>=3.0"]
+experiments = ["matplotlib>=3.6", "openpyxl>=3.0"]
+
+[project.scripts]
+dentmetrics = "dentmetrics.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 150
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

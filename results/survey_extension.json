@@ -1,0 +1,460 @@
+{
+  "n": 100,
+  "seed": 20261206,
+  "items": {
+    "T1": {
+      "topic": "Positive-case identification metric",
+      "kind": "theory",
+      "correct": 6,
+      "n": 100,
+      "pct": 6.0,
+      "wilson95_pct": [
+        2.7786123963188194,
+        12.47681544589592
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "Recall": 39.0,
+        "Sensitivity": 39.0,
+        "Precision": 37.0,
+        "Specificity": 14.000000000000002,
+        "F1 Score": 7.000000000000001
+      },
+      "most_chosen_wrong_option": "Precision"
+    },
+    "T2": {
+      "topic": "Metrics for multi-threshold classification",
+      "kind": "theory",
+      "correct": 5,
+      "n": 100,
+      "pct": 5.0,
+      "wilson95_pct": [
+        2.154367915436796,
+        11.175046923191912
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "Area Under the Receiver Operating Characteristic (ROC) Curve": 41.0,
+        "Area Under the Precision-Recall Curve": 34.0,
+        "Accuracy": 32.0,
+        "Mean Average Precision": 12.0,
+        "Matthews Correlation Coefficient (MCC)": 6.0
+      },
+      "most_chosen_wrong_option": "Accuracy"
+    },
+    "T3": {
+      "topic": "Object detection evaluation",
+      "kind": "theory",
+      "correct": 15,
+      "n": 100,
+      "pct": 15.0,
+      "wilson95_pct": [
+        9.30598528365663,
+        23.283559590832365
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "Precision": 35.0,
+        "Intersection over Union (IoU)": 33.0,
+        "Mean Average Precision (mAP)": 27.0,
+        "Recall": 23.0,
+        "Dice Similarity Coefficient (DSC)": 7.000000000000001
+      },
+      "most_chosen_wrong_option": "Precision"
+    },
+    "T4": {
+      "topic": "F1 score properties",
+      "kind": "theory",
+      "correct": 2,
+      "n": 100,
+      "pct": 2.0,
+      "wilson95_pct": [
+        0.550196755016235,
+        7.001179072854388
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "F1 score is calculated as the harmonic mean of precision and recall.": 40.0,
+        "It measures the trade-off between sensitivity and specificity.": 34.0,
+        "F1 score is suitable even for imbalanced datasets where the minority class is of higher interest.": 34.0,
+        "Unlike specificity and precision, F1 score takes into account both false positives and false negatives.": 15.0,
+        "It represents the true positive rate in segmentation tasks.": 9.0
+      },
+      "most_chosen_wrong_option": "It measures the trade-off between sensitivity and specificity."
+    },
+    "T5": {
+      "topic": "IoU vs DSC",
+      "kind": "theory",
+      "correct": 1,
+      "n": 100,
+      "pct": 1.0,
+      "wilson95_pct": [
+        0.17674320641406505,
+        5.4486196178705315
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "Both metrics evaluate the boundary similarity, IoU for bounding boxes and DSC for segmentation masks.": 39.0,
+        "IoU penalizes small overlaps more than DSC.": 28.999999999999996,
+        "DSC is more sensitive to minor segmentation errors than IoU": 27.0,
+        "DSC and IoU are mathematically identical metrics.": 16.0,
+        "IoU is used for bounding boxes, while DSC is commonly used for pixel-based segmentation.": 14.000000000000002
+      },
+      "most_chosen_wrong_option": "Both metrics evaluate the boundary similarity, IoU for bounding boxes and DSC for segmentation masks."
+    },
+    "T6": {
+      "topic": "Balanced accuracy definition",
+      "kind": "theory",
+      "correct": 6,
+      "n": 100,
+      "pct": 6.0,
+      "wilson95_pct": [
+        2.7786123963188194,
+        12.47681544589592
+      ],
+      "chance_pct_uniform_nonempty_subset": 3.225806451612903,
+      "option_selected_pct": {
+        "It is important because accuracy is sensitive to class imbalance.": 45.0,
+        "It is the arithmetic mean of sensitivity and specificity.": 30.0,
+        "It improves the precision of minority class predictions.": 28.999999999999996,
+        "It adjusts for class imbalances by weighting each class equally.": 20.0,
+        "It reduces overfitting in highly imbalanced datasets.": 7.000000000000001
+      },
+      "most_chosen_wrong_option": "It improves the precision of minority class predictions."
+    },
+    "A1": {
+      "topic": "Minimise missed oral cancer cases (screening)",
+      "kind": "applied",
+      "correct": 36,
+      "n": 100,
+      "pct": 36.0,
+      "wilson95_pct": [
+        27.271220401404328,
+        45.764597548391265
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 0.00022510387059022384,
+      "option_selected_pct": {
+        "Recall": 36.0,
+        "Precision": 28.000000000000004,
+        "Accuracy": 26.0,
+        "Intersection over Union (IoU)": 8.0,
+        "Dice similarity coefficient (DSC)": 2.0
+      },
+      "most_chosen_wrong_option": "Precision"
+    },
+    "A2": {
+      "topic": "Capture the full tooth extent in orthodontic radiology imaging",
+      "kind": "applied",
+      "correct": 32,
+      "n": 100,
+      "pct": 32.0,
+      "wilson95_pct": [
+        23.66914732499909,
+        41.662618610452384
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 0.005463259154379553,
+      "option_selected_pct": {
+        "Dice similarity coefficient (DSC)": 32.0,
+        "Mean average precision (mAP)": 31.0,
+        "Accuracy": 23.0,
+        "Area Under the Receiver Operating Characteristic (ROC) Curve": 10.0,
+        "F1 score": 4.0
+      },
+      "most_chosen_wrong_option": "Mean average precision (mAP)"
+    },
+    "A3": {
+      "topic": "Avoid false positives in caries detection",
+      "kind": "applied",
+      "correct": 37,
+      "n": 100,
+      "pct": 37.0,
+      "wilson95_pct": [
+        28.182360534324523,
+        46.77947041905709
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 8.053180670093932e-05,
+      "option_selected_pct": {
+        "Precision": 37.0,
+        "Recall": 20.0,
+        "Specificity": 16.0,
+        "Accuracy": 16.0,
+        "Sensitivity": 11.0
+      },
+      "most_chosen_wrong_option": "Recall"
+    },
+    "A4": {
+      "topic": "Identify & localise multiple lesions in CBCT",
+      "kind": "applied",
+      "correct": 22,
+      "n": 100,
+      "pct": 22.0,
+      "wilson95_pct": [
+        15.0012823846054,
+        31.070353514985793
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 0.6171557468632304,
+      "option_selected_pct": {
+        "Intersection over Union (IoU)": 27.0,
+        "Accuracy": 23.0,
+        "Recall": 23.0,
+        "Mean Average Precision (mAP)": 22.0,
+        "Dice Similarity Coefficient (DSC)": 5.0
+      },
+      "most_chosen_wrong_option": "Intersection over Union (IoU)"
+    },
+    "A5": {
+      "topic": "Balance false positives & false negatives in cancer screening",
+      "kind": "applied",
+      "correct": 26,
+      "n": 100,
+      "pct": 26.0,
+      "wilson95_pct": [
+        18.404698464748133,
+        35.37098944918718
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 0.13438762180435915,
+      "option_selected_pct": {
+        "Specificity": 28.000000000000004,
+        "F1 Score": 26.0,
+        "Precision": 24.0,
+        "Accuracy": 15.0,
+        "Dice Similarity Coefficient (DSC)": 7.000000000000001
+      },
+      "most_chosen_wrong_option": "Specificity"
+    },
+    "A6": {
+      "topic": "Predict rare implant failure across thresholds",
+      "kind": "applied",
+      "correct": 17,
+      "n": 100,
+      "pct": 17.0,
+      "wilson95_pct": [
+        10.893566114059931,
+        25.548004767601125
+      ],
+      "chance_pct": 20.0,
+      "binomial_p_vs_chance": 0.5322562125569839,
+      "option_selected_pct": {
+        "Accuracy": 31.0,
+        "Cross entropy loss": 22.0,
+        "Matthews Correlation Coefficient": 20.0,
+        "Area Under the Receiver Operating Characteristic (ROC) Curve": 17.0,
+        "F1 score": 10.0
+      },
+      "most_chosen_wrong_option": "Accuracy"
+    }
+  },
+  "score_means_bootstrap": {
+    "overall_strict": {
+      "mean_pct": 17.083333333333332,
+      "ci95_pct": [
+        14.083333333333336,
+        20.166666666666664
+      ]
+    },
+    "overall_partial": {
+      "mean_pct": 25.91666666666666,
+      "ci95_pct": [
+        22.95833333333333,
+        28.98645833333334
+      ]
+    },
+    "theory_partial": {
+      "mean_pct": 23.499999999999996,
+      "ci95_pct": [
+        20.916666666666664,
+        26.08402777777778
+      ]
+    },
+    "applied": {
+      "mean_pct": 28.33333333333333,
+      "ci95_pct": [
+        23.995833333333337,
+        33.0
+      ]
+    }
+  },
+  "reliability": {
+    "kr20_strict_12_items": 0.5950113378684807,
+    "alpha_partial_credit_12_items": 0.5422692457444328,
+    "kr20_applied_6_items": 0.4468571428571431,
+    "item_rest_correlation_strict": {
+      "T1": 0.447339024627659,
+      "T2": 0.3443784128369114,
+      "T3": 0.08791002617623121,
+      "T4": 0.11686340806974281,
+      "T5": 0.22184905282001205,
+      "T6": 0.5541413060503554,
+      "A1": 0.22965594183441035,
+      "A2": 0.34239147260492486,
+      "A3": -0.013651305465177871,
+      "A4": 0.22622304605858795,
+      "A5": 0.3595646535645399,
+      "A6": 0.5179205277048756
+    }
+  },
+  "confidence": {
+    "mean_confidence_vs_overall_partial": {
+      "rho": 0.33112438290728013,
+      "ci95": [
+        0.1325797294747318,
+        0.5052225778122075
+      ],
+      "p": 0.0007652428059786911,
+      "n": 100
+    },
+    "mean_confidence_vs_overall_strict": {
+      "rho": 0.3554848519179156,
+      "ci95": [
+        0.16155426311644916,
+        0.536235658123465
+      ],
+      "p": 0.0002840172995720888,
+      "n": 100
+    },
+    "self_rated_proficiency_vs_overall_partial": {
+      "rho": 0.2811349029841084,
+      "ci95": [
+        0.07978821077194811,
+        0.474628965356234
+      ],
+      "p": 0.004605780091523907,
+      "n": 100
+    },
+    "confidence_change_vs_overall_partial": {
+      "rho": 0.17947914422296754,
+      "ci95": [
+        -0.01533221469283936,
+        0.3661098241646031
+      ],
+      "p": 0.0739754239748206,
+      "n": 100
+    },
+    "pct_confidence_decreased": 51.0,
+    "per_metric": {
+      "Recall": {
+        "linked_items": [
+          "T1",
+          "A1"
+        ],
+        "n_very_or_extremely_confident": 17,
+        "pct_of_those_with_no_linked_item_fully_correct": 29.411764705882355,
+        "pct_of_others_with_no_linked_item_fully_correct": 69.87951807228916,
+        "spearman_conf_vs_linked_items_correct": {
+          "rho": 0.25400706879746476,
+          "ci95": [
+            0.05150869664714364,
+            0.4458125138147855
+          ],
+          "p": 0.010769016815012676,
+          "n": 100
+        }
+      },
+      "Precision": {
+        "linked_items": [
+          "A3"
+        ],
+        "n_very_or_extremely_confident": 21,
+        "pct_of_those_with_no_linked_item_fully_correct": 61.904761904761905,
+        "pct_of_others_with_no_linked_item_fully_correct": 63.29113924050633,
+        "spearman_conf_vs_linked_items_correct": {
+          "rho": -0.011187446732864712,
+          "ci95": [
+            -0.2167029150660715,
+            0.18913735954994
+          ],
+          "p": 0.9120355533206759,
+          "n": 100
+        }
+      },
+      "F1 Score": {
+        "linked_items": [
+          "T4",
+          "A5"
+        ],
+        "n_very_or_extremely_confident": 16,
+        "pct_of_those_with_no_linked_item_fully_correct": 25.0,
+        "pct_of_others_with_no_linked_item_fully_correct": 82.14285714285714,
+        "spearman_conf_vs_linked_items_correct": {
+          "rho": 0.3763773658329415,
+          "ci95": [
+            0.17513137127282377,
+            0.5608502830099333
+          ],
+          "p": 0.0001136777020566176,
+          "n": 100
+        }
+      },
+      "AUC-ROC": {
+        "linked_items": [
+          "T2",
+          "A6"
+        ],
+        "n_very_or_extremely_confident": 14,
+        "pct_of_those_with_no_linked_item_fully_correct": 57.14285714285714,
+        "pct_of_others_with_no_linked_item_fully_correct": 84.88372093023256,
+        "spearman_conf_vs_linked_items_correct": {
+          "rho": 0.2288368195980063,
+          "ci95": [
+            0.01677750966352347,
+            0.4282056184983845
+          ],
+          "p": 0.02201695385308898,
+          "n": 100
+        }
+      },
+      "Dice Similarity Coefficient": {
+        "linked_items": [
+          "T5",
+          "A2"
+        ],
+        "n_very_or_extremely_confident": 11,
+        "pct_of_those_with_no_linked_item_fully_correct": 54.54545454545454,
+        "pct_of_others_with_no_linked_item_fully_correct": 69.66292134831461,
+        "spearman_conf_vs_linked_items_correct": {
+          "rho": 0.18122697012997005,
+          "ci95": [
+            -0.007620324372228638,
+            0.3603056984901412
+          ],
+          "p": 0.07115953601971416,
+          "n": 100
+        }
+      },
+      "Intersection over Union": {
+        "linked_items": [
+          "T5"
+        ],
+        "n_very_or_extremely_confident": 13,
+        "pct_of_those_with_no_linked_item_fully_correct": 100.0,
+        "pct_of_others_with_no_linked_item_fully_correct": 98.85057471264368,
+        "spearman_conf_vs_linked_items_correct": null
+      }
+    }
+  },
+  "ai_experience": {
+    "n_no_experience": 40,
+    "n_some_experience": 60,
+    "mean_overall_partial_pct_some": 29.51388888888889,
+    "mean_overall_partial_pct_none": 20.520833333333332,
+    "difference_some_minus_none_pct": 8.993055555555557,
+    "difference_ci95": [
+      3.9204393719917725,
+      14.020609743265988
+    ],
+    "mann_whitney_p": 0.014377792395034844,
+    "note": "Exploratory; the article did not analyse subgroups. 'No experience' = selected only 'I have no experience or strong familiarity with AI.'"
+  },
+  "key_sensitivity": {
+    "A3_published_key_precision_pct": 37.0,
+    "A3_if_specificity_also_accepted_pct": 53.0,
+    "applied_mean_pct_published_key": 28.333333333333332,
+    "applied_mean_pct_if_specificity_also_accepted": 31.0,
+    "rationale": "The A3 stem asks to avoid labelling healthy teeth as decayed; specificity (TN/(TN+FP)) measures exactly that among healthy teeth, precision measures it among teeth called decayed. Sensitivity analysis only."
+  }
+}

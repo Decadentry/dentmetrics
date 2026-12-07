@@ -1,0 +1,10 @@
+{
+  "seed": 20261208,
+  "n_scenarios": 20000,
+  "images_per_method": 40,
+  "pct_mean_dsc_vs_mean_iou_rank_disagree": 4.62,
+  "n_close_pairs_abs_mean_dsc_diff_lt_0.02": 2152,
+  "pct_disagree_among_close_pairs": 32.388475836431226,
+  "per_image_disagreements_in_100000_pairs": 0,
+  "design": "per-image DSC ~ Beta(mean*kappa, (1-mean)*kappa), mean U(0.6,0.95), kappa U(5,100), failure share U(0,0.2) with DSC U(0,0.3)"
+}

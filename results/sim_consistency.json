@@ -1,0 +1,60 @@
+{
+  "A_sens_spec_acc_pct1": {
+    "metrics": [
+      "sensitivity",
+      "specificity",
+      "accuracy"
+    ],
+    "decimals": 1,
+    "percent": true,
+    "n_matrices": 1000,
+    "sanity_pct_true_matrix_among_solutions": 100.0,
+    "pct_unique_solution": 72.2,
+    "median_solutions": 1.0,
+    "p90_solutions": 3.0,
+    "seconds": 6.0
+  },
+  "B_sens_spec_ppv_acc_pct1": {
+    "metrics": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "accuracy"
+    ],
+    "decimals": 1,
+    "percent": true,
+    "n_matrices": 1000,
+    "sanity_pct_true_matrix_among_solutions": 100.0,
+    "pct_unique_solution": 94.6,
+    "median_solutions": 1.0,
+    "p90_solutions": 1.0,
+    "seconds": 5.9
+  },
+  "C_six_metrics_frac2": {
+    "metrics": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "accuracy",
+      "f1"
+    ],
+    "decimals": 2,
+    "percent": false,
+    "n_matrices": 1000,
+    "sanity_pct_true_matrix_among_solutions": 100.0,
+    "pct_unique_solution": 24.3,
+    "median_solutions": 6.0,
+    "p90_solutions": 63.0,
+    "seconds": 15.4
+  },
+  "typo_detection_set_B_accuracy_shift_pct_detected": {
+    "0.2": 99.4,
+    "0.5": 100.0,
+    "1.0": 100.0,
+    "2.0": 100.0,
+    "5.0": 99.8
+  },
+  "seed": 20261211,
+  "design": "n U{50..1000}, prevalence U(0.05,0.6), sensitivity and specificity U(0.5,0.99) (binomial draws)"
+}
