@@ -170,6 +170,8 @@ Please cite the article, the dataset and this software (see [`CITATION.cff`](CIT
 - Ramani R, et al. Survey data (v1.0). Zenodo; 2025. doi:[10.5281/zenodo.18111904](https://doi.org/10.5281/zenodo.18111904) (CC BY 4.0)
 - Boustani Hezarani H. dentmetrics (v1.0.0). Decadentry; 2026. https://github.com/Decadentry/dentmetrics. doi:10.5281/zenodo.25073752
 
+Technical note (PDF, CC BY 4.0): [10.5281/zenodo.25073825](https://doi.org/10.5281/zenodo.25073825).
+
 ## Acknowledgement
 
 The survey data and its design are the work of Ramani et al. and the ITU/WHO/WIPO Global Initiative on
