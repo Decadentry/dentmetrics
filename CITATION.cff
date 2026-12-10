@@ -2,6 +2,14 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it, the original article and the survey dataset below."
 title: "dentmetrics: task-aware performance metrics for dental AI and an open re-analysis of a metrics-knowledge survey"
 version: 1.0.0
+doi: "10.5281/zenodo.25073752"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25073751"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25073752"
+    description: "Version 1.0.0"
 date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/Decadentry/dentmetrics"

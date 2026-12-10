@@ -1,6 +1,7 @@
 # dentmetrics
 
 [![tests](https://github.com/Decadentry/dentmetrics/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/dentmetrics/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25073752.svg)](https://doi.org/10.5281/zenodo.25073752)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10-3.12](https://img.shields.io/badge/python-3.10--3.12-blue.svg)](pyproject.toml)
 
@@ -167,7 +168,7 @@ Please cite the article, the dataset and this software (see [`CITATION.cff`](CIT
   cross-sectional survey of researchers and clinicians. *Int Dent J.* 2026;76(4):109566.
   doi:[10.1016/j.identj.2026.109566](https://doi.org/10.1016/j.identj.2026.109566)
 - Ramani R, et al. Survey data (v1.0). Zenodo; 2025. doi:[10.5281/zenodo.18111904](https://doi.org/10.5281/zenodo.18111904) (CC BY 4.0)
-- Boustani Hezarani H. dentmetrics (v1.0.0). Decadentry; 2026. https://github.com/Decadentry/dentmetrics (Zenodo DOI added at the first release)
+- Boustani Hezarani H. dentmetrics (v1.0.0). Decadentry; 2026. https://github.com/Decadentry/dentmetrics. doi:10.5281/zenodo.25073752
 
 ## Acknowledgement
 
